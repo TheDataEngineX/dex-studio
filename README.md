@@ -21,7 +21,8 @@ Rules:
   this repo may become cloud-only.
 - No domain logic here. Domain apps live in their own repos (Layer 2).
 
-Status: fresh start (2026-10-28). The previous dex-studio codebase,
-including its unpushed local commits, was removed in full at the
-founder's direction. Skeleton only - the CLI lands with the M0/M1
-milestones of the foundation package.
+Status: initial version 0.0.1. The `dataenginex check` command
+exists: it loads a project file and validates it against the
+foundation's public API. `run` and `receipt` land with M1;
+`serve` follows. (The previous dex-studio codebase was removed
+in full at the founder's direction, 2026-10-28.)
