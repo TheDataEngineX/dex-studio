@@ -21,7 +21,7 @@ Rules:
   this repo may become cloud-only.
 - No domain logic here. Domain apps live in their own repos (Layer 2).
 
-Status: fresh start (2026-10-28). The previous dex-studio codebase,
-including its unpushed local commits, was removed in full at the
-founder's direction. check / run / receipt are implemented (M0/M1a);
-init templates and serve land later.
+Status: initial version 0.0.1. check / run / receipt are
+implemented (M0/M1a); init templates land with M1b and serve
+later. (The previous dex-studio codebase was removed in full
+at the founder's direction, 2026-10-28.)
